@@ -32,10 +32,6 @@ I'm a computer science engineer in the **van Eps Laminitis & Endocrinology Labor
   <img alt="KiCad" src="https://img.shields.io/badge/KiCad-011F5B?style=flat-square&logo=kicad&logoColor=white">
 </p>
 
-## Open source
-
-- **[Deep2Sleap](https://github.com/SomaCoder/Deep2Sleap)**: converts DeepLabCut inference output (`.h5`) into SLEAP projects for human and quadruped pose data.
-
 ## Support
 
 <a href="https://github.com/sponsors/SomaCoder"><img src="assets/btn-sponsor.png" height="44" alt="Sponsor on GitHub"></a>&nbsp;&nbsp;<a href="https://ko-fi.com/somacoder"><img src="assets/btn-kofi.png" height="44" alt="Support on Ko-fi"></a>
