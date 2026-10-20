@@ -1,7 +1,11 @@
-<!-- Banner and button images are rendered from assets/src (see assets/src/render.ps1). -->
+<!-- Banner and button sources: assets/src (render.ps1).
+     Penn colors and web typefaces: https://branding.web-resources.upenn.edu/web-identity
+     The official lab lockup is reproduced without modification. -->
 <p align="center">
-  <img src="assets/hero.png" width="100%" alt="G. Keith Bartley, Jr., Computer Science Engineer, Research. van Eps Laminitis and Endocrinology Laboratory, Penn Vet New Bolton Center, University of Pennsylvania.">
+  <a href="https://www.vet.upenn.edu"><img src="assets/hero-lab-lockup.png" width="100%" alt="G. Keith Bartley, Jr., Computer Science Engineer, Research. van Eps Laminitis and Endocrinology Laboratory, Penn Vet New Bolton Center, University of Pennsylvania."></a>
 </p>
+
+# G. Keith Bartley, Jr.
 
 I'm a computer science engineer in the **van Eps Laminitis & Endocrinology Laboratory** at [Penn Vet](https://www.vet.upenn.edu)'s New Bolton Center, [University of Pennsylvania](https://www.upenn.edu). I build the software, computing infrastructure, and instrumentation behind the lab's clinical equine research. That covers everything from multi-camera video and pose estimation to GPU computing and custom lab hardware.
 
@@ -9,10 +13,9 @@ I'm a computer science engineer in the **van Eps Laminitis & Endocrinology Labor
 
 | Area | Focus |
 | :-- | :-- |
-| **Computer vision** | Calibrated multi-camera stall recording, markerless equine pose estimation (ViTPose++), and multi-view joint fusion for gait and behavior analysis. |
-| **Research computing** | Slurm-scheduled GPU computing on NVIDIA Blackwell-class hardware, with reproducible, provenance-tracked analysis pipelines. |
-| **Lab instrumentation** | Data acquisition and device control, hardware prototyping, and script-first PCB workflows (Fusion ⇄ KiCad ⇄ Quilter). |
-| **Applied AI** | Source-grounded conversational assistants and voice interfaces. |
+| **Computer vision** | Multi-camera video, markerless equine pose estimation, and tools for studying gait and behavior. |
+| **Research computing** | GPU computing, reproducible analysis pipelines, and software that connects research data to usable results. |
+| **Lab instrumentation** | Data acquisition, device control, and hardware prototyping for clinical research workflows. |
 
 ## Toolkit
 
@@ -37,7 +40,7 @@ I'm a computer science engineer in the **van Eps Laminitis & Endocrinology Labor
 
 <a href="https://github.com/sponsors/SomaCoder"><img src="assets/btn-sponsor.png" height="44" alt="Sponsor on GitHub"></a>&nbsp;&nbsp;<a href="https://ko-fi.com/somacoder"><img src="assets/btn-kofi.png" height="44" alt="Support on Ko-fi"></a>
 
-If my open-source tools help your work, you can support their upkeep through [GitHub Sponsors](https://github.com/sponsors/SomaCoder) or [Ko-fi](https://ko-fi.com/somacoder). Contributions go to me personally for independent open-source work. They are not gifts to the University of Pennsylvania and are not tax-deductible.
+If my open-source tools help your work, you can support their upkeep through [GitHub Sponsors](https://github.com/sponsors/SomaCoder) or [Ko-fi](https://ko-fi.com/somacoder). Contributions support my independent open-source work, not Penn research, and are not charitable gifts to the University of Pennsylvania.
 
 <br>
 
