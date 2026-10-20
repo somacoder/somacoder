@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=block" rel="stylesheet">
+<style>
+  :root { --penn-blue:#011F5B; --penn-red:#990000; }
+  html, body { margin:0; width:300px; height:56px; overflow:hidden; background:transparent; }
+  a { box-sizing:border-box; display:flex; align-items:center; justify-content:center; gap:12px; width:300px; height:56px;
+      font:500 15px/1 Roboto, sans-serif; letter-spacing:.06em; text-decoration:none; }
+  svg { width:22px; height:22px; flex:none; }
+  .sponsor { background:var(--penn-blue); color:#fff; border:2px solid var(--penn-blue); }
+  .sponsor svg { fill:#fff; }
+  .kofi { background:#fff; color:var(--penn-blue); border:2px solid var(--penn-blue); }
+  .kofi svg { fill:none; stroke:var(--penn-red); stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+  .rule { width:1px; height:22px; background:currentColor; opacity:.35; }
+  a > span:last-child { white-space:nowrap; }
+</style>
+</head>
+<body>
+  <!-- Render with #sponsor or #kofi. -->
+  <a id="sponsor" class="sponsor">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35 10.55 20.03C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35Z"/></svg>
+    <span class="rule"></span><span>SPONSOR ON GITHUB</span>
+  </a>
+  <a id="kofi" class="kofi">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h12v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3.5v2.5M12 3.5v2.5"/></svg>
+    <span class="rule"></span><span>SUPPORT ON KO-FI</span>
+  </a>
+  <script>
+    const pick = (location.hash || '#sponsor').slice(1);
+    document.querySelectorAll('a').forEach(a => { if (a.id !== pick) a.remove(); });
+  </script>
+</body>
+</html>

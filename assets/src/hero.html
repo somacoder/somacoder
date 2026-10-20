@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Roboto:wght@400;500&display=block" rel="stylesheet">
+<style>
+  :root { --penn-blue:#011F5B; --penn-navy:#000F3A; --penn-red:#990000; --sky:#B9CDEB; }
+  html, body { margin:0; width:1280px; height:440px; overflow:hidden; background:var(--penn-blue); }
+  .top { height:118px; background:#fff; display:flex; align-items:center; justify-content:space-between; padding:0 56px; }
+  .top img { height:68px; display:block; }
+  .affil .lab-name { font:400 34px/1.1 "EB Garamond", serif; color:var(--penn-blue); }
+  .affil .unit { margin-top:10px; font:500 13.5px/1 Roboto, sans-serif; letter-spacing:.18em; color:#434343; text-transform:uppercase; }
+  .affil .unit b { color:var(--penn-red); font-weight:500; padding:0 .45em; }
+  .lockup .affil, body:not(.lockup) .top img { display:none; }
+  .top .kicker { font:500 14px/1.7 Roboto, sans-serif; letter-spacing:.22em; color:var(--penn-blue); text-transform:uppercase; text-align:right; }
+  .rule { height:6px; background:var(--penn-red); }
+  .field { position:relative; height:316px; overflow:hidden; background:var(--penn-blue); }
+  .art { position:absolute; inset:0 0 0 auto; width:720px; overflow:hidden; background:var(--penn-blue);
+         -webkit-mask-image:linear-gradient(to right, transparent 0, #000 42%), linear-gradient(to top, transparent 0, #000 18%);
+         -webkit-mask-composite:source-in; mask-image:linear-gradient(to right, transparent 0, #000 42%), linear-gradient(to top, transparent 0, #000 18%); mask-composite:intersect; }
+  .art img { position:absolute; width:1100px; left:150px; top:-84px; filter:grayscale(1) contrast(1.25) brightness(1.05); mix-blend-mode:screen; opacity:.62; }
+  .bars i { position:absolute; display:block; height:3px; background:var(--penn-red); }
+  .bars i.s { background:var(--sky); opacity:.55; height:2px; }
+  .handle { position:absolute; right:48px; bottom:28px; font:500 13px/1 Roboto, sans-serif; letter-spacing:.32em; color:#fff; opacity:.8; }
+  .text { position:absolute; left:56px; top:40px; width:660px; }
+  .eyebrow { font:500 15px/1 Roboto, sans-serif; letter-spacing:.2em; color:var(--sky); text-transform:uppercase; }
+  h1 { font:400 70px/1 "EB Garamond", serif; color:#fff; margin:18px 0 10px; letter-spacing:.2px; }
+  .role { font:italic 400 31px/1.2 "EB Garamond", serif; color:#fff; }
+  .lab { margin-top:22px; padding-top:16px; border-top:1px solid rgba(185,205,235,.35); width:620px;
+         font:400 20px/1.45 Roboto, sans-serif; color:var(--sky); }
+</style>
+</head>
+<body>
+  <!-- Default: text-only affiliation. Append #lockup to the URL to render the official lab lockup instead. -->
+  <script>if (location.hash === '#lockup') document.body.classList.add('lockup');</script>
+  <div class="top">
+    <img src="vaneps-lab-lockup.svg" alt="">
+    <div class="affil">
+      <div class="lab-name">van Eps Laminitis &amp; Endocrinology Laboratory</div>
+      <div class="unit">Penn Vet New Bolton Center<b>&middot;</b>University of Pennsylvania</div>
+    </div>
+    <div class="kicker">Research Software<br>&amp; Computing</div>
+  </div>
+  <div class="rule"></div>
+  <div class="field">
+    <div class="art"><img src="soma-art.jpg" alt=""></div>
+    <div class="bars">
+      <i style="left:842px; top:132px; width:118px"></i>
+      <i style="left:1004px; top:139px; width:46px"></i>
+      <i style="left:1118px; top:214px; width:84px"></i>
+      <i class="s" style="left:760px; top:188px; width:64px"></i>
+      <i class="s" style="left:1060px; top:66px; width:38px"></i>
+    </div>
+    <div class="handle">SOMACODER</div>
+    <div class="text">
+      <div class="eyebrow">Clinical Research Computing</div>
+      <h1>G. Keith Bartley, Jr.</h1>
+      <div class="role">Computer Science Engineer, Research</div>
+      <div class="lab">Computer vision, research computing, and lab instrumentation for clinical equine research at New Bolton Center.</div>
+    </div>
+  </div>
+</body>
+</html>
