@@ -2,18 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital@1&family=Roboto:wght@500&display=block" rel="stylesheet">
 <style>
-  :root { --penn-blue:#011F5B; --penn-navy:#000F3A; --penn-red:#990000; --sky:#B9CDEB; }
-  html, body { margin:0; width:1280px; height:180px; overflow:hidden; background:var(--penn-navy); }
-  .rule { height:4px; background:var(--penn-red); }
-  .strip { position:relative; height:176px; overflow:hidden; }
-  /* Original SomaCoder artwork, cropped to the wordmark band and vignetted into Penn navy. */
+  :root { --ink:#0E151D; --teal:#5CC8B8; }
+  html, body { margin:0; width:1280px; height:180px; overflow:hidden; background:var(--ink); }
+  .rule { height:2px; background:linear-gradient(to right, transparent, var(--teal) 20%, var(--teal) 80%, transparent); opacity:.6; }
+  .strip { position:relative; height:178px; overflow:hidden; }
+  /* Original SomaCoder artwork, cropped to the wordmark band and vignetted into the profile background. */
   .strip img { position:absolute; width:980px; left:150px; top:-304px;
     -webkit-mask-image:linear-gradient(to right, transparent 0, #000 12%, #000 88%, transparent 100%);
             mask-image:linear-gradient(to right, transparent 0, #000 12%, #000 88%, transparent 100%); }
   .strip::after { content:""; position:absolute; inset:0;
-    background:linear-gradient(to bottom, var(--penn-navy) 0, rgba(0,15,58,0) 24%, rgba(0,15,58,0) 76%, var(--penn-navy) 100%); }
+    background:linear-gradient(to bottom, var(--ink) 0, rgba(14,21,29,0) 24%, rgba(14,21,29,0) 76%, var(--ink) 100%); }
 </style>
 </head>
 <body>

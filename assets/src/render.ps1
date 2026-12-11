@@ -1,6 +1,6 @@
 # Renders the HTML sources in this folder to 2x PNGs in ..\ using headless Microsoft Edge.
 # Usage: powershell -ExecutionPolicy Bypass -File assets\src\render.ps1 [-Only hero]
-# Requires network access for Google Fonts (EB Garamond, Roboto: the web typefaces used on upenn.edu).
+# Requires network access for Google Fonts (Inter, IBM Plex Mono).
 param([string]$Only)
 
 $src = $PSScriptRoot
@@ -14,8 +14,7 @@ if (-not $edge) { throw 'Microsoft Edge or Google Chrome is required.' }
 
 # Each output PNG = source page (#variant optional) rendered at CSS width,height and 2x scale for high-DPI screens.
 $pages = @(
-    @{ Out = 'hero';            Src = 'hero.html';           Size = '1280,440' }
-    @{ Out = 'hero-lab-lockup'; Src = 'hero.html#lockup';    Size = '1280,440' }
+    @{ Out = 'hero';            Src = 'hero.html';           Size = '1280,400' }
     @{ Out = 'btn-sponsor';     Src = 'button.html#sponsor'; Size = '300,56' }
     @{ Out = 'btn-kofi';        Src = 'button.html#kofi';    Size = '300,56' }
     @{ Out = 'soma-signature';  Src = 'soma-signature.html'; Size = '1280,180' }

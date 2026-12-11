@@ -2,17 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=block" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&display=block" rel="stylesheet">
 <style>
-  :root { --penn-blue:#011F5B; --penn-red:#990000; }
+  :root { --ink:#0E151D; --line:#263443; --text:#EEF3F7; --teal:#5CC8B8; --amber:#E9A24F; }
   html, body { margin:0; width:300px; height:56px; overflow:hidden; background:transparent; }
   a { box-sizing:border-box; display:flex; align-items:center; justify-content:center; gap:12px; width:300px; height:56px;
-      font:500 15px/1 Roboto, sans-serif; letter-spacing:.06em; text-decoration:none; }
+      border-radius:8px; font:600 15px/1 Inter, sans-serif; letter-spacing:.06em; text-decoration:none; }
   svg { width:22px; height:22px; flex:none; }
-  .sponsor { background:var(--penn-blue); color:#fff; border:2px solid var(--penn-blue); }
-  .sponsor svg { fill:#fff; }
-  .kofi { background:#fff; color:var(--penn-blue); border:2px solid var(--penn-blue); }
-  .kofi svg { fill:none; stroke:var(--penn-red); stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+  .sponsor { background:var(--teal); color:var(--ink); border:2px solid var(--teal); }
+  .sponsor svg { fill:var(--ink); }
+  .kofi { background:var(--ink); color:var(--text); border:2px solid var(--line); }
+  .kofi svg { fill:none; stroke:var(--amber); stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
   .rule { width:1px; height:22px; background:currentColor; opacity:.35; }
   a > span:last-child { white-space:nowrap; }
 </style>

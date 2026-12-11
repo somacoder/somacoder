@@ -2,62 +2,99 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Roboto:wght@400;500&display=block" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=block" rel="stylesheet">
 <style>
-  :root { --penn-blue:#011F5B; --penn-navy:#000F3A; --penn-red:#990000; --sky:#B9CDEB; }
-  html, body { margin:0; width:1280px; height:440px; overflow:hidden; background:var(--penn-blue); }
-  .top { height:118px; background:#fff; display:flex; align-items:center; justify-content:space-between; padding:0 56px; }
-  .top img { height:68px; display:block; }
-  .affil .lab-name { font:400 34px/1.1 "EB Garamond", serif; color:var(--penn-blue); }
-  .affil .unit { margin-top:10px; font:500 13.5px/1 Roboto, sans-serif; letter-spacing:.18em; color:#434343; text-transform:uppercase; }
-  .affil .unit b { color:var(--penn-red); font-weight:500; padding:0 .45em; }
-  .lockup .affil, body:not(.lockup) .top img { display:none; }
-  .top .kicker { font:500 14px/1.7 Roboto, sans-serif; letter-spacing:.22em; color:var(--penn-blue); text-transform:uppercase; text-align:right; }
-  .rule { height:6px; background:var(--penn-red); }
-  .field { position:relative; height:316px; overflow:hidden; background:var(--penn-blue); }
-  .art { position:absolute; inset:0 0 0 auto; width:720px; overflow:hidden; background:var(--penn-blue);
-         -webkit-mask-image:linear-gradient(to right, transparent 0, #000 42%), linear-gradient(to top, transparent 0, #000 18%);
-         -webkit-mask-composite:source-in; mask-image:linear-gradient(to right, transparent 0, #000 42%), linear-gradient(to top, transparent 0, #000 18%); mask-composite:intersect; }
-  .art img { position:absolute; width:1100px; left:150px; top:-84px; filter:grayscale(1) contrast(1.25) brightness(1.05); mix-blend-mode:screen; opacity:.62; }
-  .bars i { position:absolute; display:block; height:3px; background:var(--penn-red); }
-  .bars i.s { background:var(--sky); opacity:.55; height:2px; }
-  .handle { position:absolute; right:48px; bottom:28px; font:500 13px/1 Roboto, sans-serif; letter-spacing:.32em; color:#fff; opacity:.8; }
-  .text { position:absolute; left:56px; top:40px; width:660px; }
-  .eyebrow { font:500 15px/1 Roboto, sans-serif; letter-spacing:.2em; color:var(--sky); text-transform:uppercase; }
-  h1 { font:400 70px/1 "EB Garamond", serif; color:#fff; margin:18px 0 10px; letter-spacing:.2px; }
-  .role { font:italic 400 31px/1.2 "EB Garamond", serif; color:#fff; }
-  .lab { margin-top:22px; padding-top:16px; border-top:1px solid rgba(185,205,235,.35); width:620px;
-         font:400 20px/1.45 Roboto, sans-serif; color:var(--sky); }
+  :root { --ink:#0E151D; --ink-2:#131C26; --line:#263443; --text:#EEF3F7; --muted:#A3B3C2; --teal:#5CC8B8; --amber:#E9A24F; }
+  html, body { margin:0; width:1280px; height:400px; overflow:hidden; background:var(--ink); }
+  .field { position:relative; width:1280px; height:400px; overflow:hidden;
+           background:radial-gradient(ellipse 70% 90% at 82% 55%, var(--ink-2) 0, var(--ink) 70%); }
+  .grid { position:absolute; inset:0 0 0 auto; width:760px;
+          background-image:radial-gradient(circle, rgba(163,179,194,.16) 1px, transparent 1.4px); background-size:22px 22px;
+          -webkit-mask-image:linear-gradient(to right, transparent 0, #000 45%); mask-image:linear-gradient(to right, transparent 0, #000 45%); }
+  svg.art { position:absolute; right:40px; top:36px; width:640px; height:340px; }
+  .text { position:absolute; left:64px; top:72px; width:640px; }
+  .eyebrow { font:500 13px/1 "IBM Plex Mono", monospace; letter-spacing:.16em; color:var(--teal); text-transform:uppercase; }
+  h1 { font:600 60px/1.05 Inter, sans-serif; letter-spacing:-.02em; color:var(--text); margin:22px 0 12px; }
+  .role { font:500 24px/1.3 Inter, sans-serif; color:var(--text); opacity:.92; }
+  .about { margin-top:24px; padding-top:18px; border-top:1px solid var(--line); width:560px;
+           font:400 18px/1.5 Inter, sans-serif; color:var(--muted); }
+  .handle { position:absolute; left:64px; bottom:40px; font:500 13px/1 "IBM Plex Mono", monospace; letter-spacing:.24em; color:var(--muted); }
+  .handle b { color:var(--teal); font-weight:500; }
 </style>
 </head>
 <body>
-  <!-- Default: text-only affiliation. Append #lockup to the URL to render the official lab lockup instead. -->
-  <script>if (location.hash === '#lockup') document.body.classList.add('lockup');</script>
-  <div class="top">
-    <img src="vaneps-lab-lockup.svg" alt="">
-    <div class="affil">
-      <div class="lab-name">van Eps Laminitis &amp; Endocrinology Laboratory</div>
-      <div class="unit">Penn Vet New Bolton Center<b>&middot;</b>University of Pennsylvania</div>
-    </div>
-    <div class="kicker">Research Software<br>&amp; Computing</div>
-  </div>
-  <div class="rule"></div>
   <div class="field">
-    <div class="art"><img src="soma-art.jpg" alt=""></div>
-    <div class="bars">
-      <i style="left:842px; top:132px; width:118px"></i>
-      <i style="left:1004px; top:139px; width:46px"></i>
-      <i style="left:1118px; top:214px; width:84px"></i>
-      <i class="s" style="left:760px; top:188px; width:64px"></i>
-      <i class="s" style="left:1060px; top:66px; width:38px"></i>
-    </div>
-    <div class="handle">SOMACODER</div>
+    <div class="grid"></div>
+    <svg class="art" viewBox="0 0 640 340" aria-hidden="true"></svg>
     <div class="text">
-      <div class="eyebrow">Clinical Research Computing</div>
+      <div class="eyebrow">Computer vision &middot; GPU computing &middot; Lab hardware</div>
       <h1>G. Keith Bartley, Jr.</h1>
-      <div class="role">Computer Science Engineer, Research</div>
-      <div class="lab">Computer vision, research computing, and lab instrumentation for clinical equine research at New Bolton Center.</div>
+      <div class="role">Research software engineer</div>
+      <div class="about">I build software, computing systems, and lab hardware for veterinary research.</div>
     </div>
+    <div class="handle"><b>@</b>SOMACODER</div>
   </div>
+<script>
+  // Original artwork: a walking horse drawn as a pose-estimation keypoint skeleton, with tracked hoof trails.
+  const svg = document.querySelector('svg.art');
+  const NS = 'http://www.w3.org/2000/svg';
+  const add = (tag, attrs) => { const el = document.createElementNS(NS, tag); for (const k in attrs) el.setAttribute(k, attrs[k]); svg.appendChild(el); return el; };
+  const ground = 318;
+  const p = {
+    nose:[572,150], eye:[532,92], poll:[514,68], ear:[506,40], throat:[496,120],
+    withers:[392,96], back:[320,112], croup:[238,98], tail:[214,108], tailMid:[198,156], tailTip:[194,206],
+    shoulder:[432,170], elbow:[404,208],
+    fKneeA:[434,252], fFetA:[454,292], fHoofA:[466,ground-14],
+    fKneeB:[400,256], fFetB:[394,298], fHoofB:[398,ground],
+    hip:[252,140], stifle:[274,198],
+    hHockA:[238,244], hFetA:[242,294], hHoofA:[248,ground],
+    hHockB:[216,240], hFetB:[192,290], hHoofB:[180,ground-8]
+  };
+  const bones = [
+    ['nose','eye'],['eye','poll'],['poll','ear'],['nose','throat'],
+    ['poll','withers'],['throat','shoulder'],
+    ['withers','back'],['back','croup'],['croup','tail'],['tail','tailMid'],['tailMid','tailTip'],
+    ['withers','shoulder'],['shoulder','elbow'],
+    ['elbow','fKneeA'],['fKneeA','fFetA'],['fFetA','fHoofA'],
+    ['elbow','fKneeB'],['fKneeB','fFetB'],['fFetB','fHoofB'],
+    ['croup','hip'],['hip','stifle'],
+    ['stifle','hHockA'],['hHockA','hFetA'],['hFetA','hHoofA'],
+    ['stifle','hHockB'],['hHockB','hFetB'],['hFetB','hHoofB']
+  ];
+  const poly = (pts) => pts.map(([x, y]) => x + ',' + y).join(' ');
+  // Faint body mass so the skeleton reads as a horse.
+  const mass = { fill:'#5CC8B8', opacity:.07 };
+  add('polygon', { points: poly([p.withers, p.back, p.croup, p.tail, [212,154], [236,190], p.stifle, [300,210], [372,214], p.elbow, p.shoulder]), ...mass });
+  add('polygon', { points: poly([p.poll, p.withers, p.shoulder, p.throat]), ...mass });
+  add('polygon', { points: poly([p.ear, p.poll, p.eye, p.nose, [560,160], p.throat]), ...mass });
+  // Ground line with footfall ticks: amber under the hooves in contact.
+  add('line', { x1:96, y1:ground+4, x2:624, y2:ground+4, stroke:'#263443', 'stroke-width':1.5 });
+  [[122,1],[248,0],[318,1],[398,0],[540,1],[600,1]].forEach(([x, dim]) =>
+    add('line', { x1:x, y1:ground-2, x2:x, y2:ground+10, stroke: dim ? '#3A4A5B' : '#E9A24F', 'stroke-width':2 }));
+  // Tracked trails behind the swinging hooves and the head.
+  const trail = (from, to, lift, n, color) => {
+    for (let i = 0; i < n - 1; i++) {
+      const t = i / (n - 1);
+      const x = from[0] + (to[0] - from[0]) * t;
+      const y = from[1] + (to[1] - from[1]) * t - lift * Math.sin(Math.PI * t);
+      add('circle', { cx:x, cy:y, r:1.4 + 2.2 * t, fill:color, opacity:(0.12 + 0.55 * t).toFixed(2) });
+    }
+  };
+  trail([360, ground], p.fHoofA, 30, 11, '#5CC8B8');
+  trail([128, ground], p.hHoofB, 12, 7, '#5CC8B8');
+  trail([524, 160], p.nose, -8, 8, '#A3B3C2');
+  for (const [a, b] of bones)
+    add('line', { x1:p[a][0], y1:p[a][1], x2:p[b][0], y2:p[b][1], stroke:'#5CC8B8', 'stroke-width':2.2, 'stroke-linecap':'round', opacity:.9 });
+  const accent = new Set(['fHoofA','hHoofB','nose']);
+  for (const key in p) {
+    const [x, y] = p[key];
+    if (accent.has(key)) add('circle', { cx:x, cy:y, r:9, fill:'none', stroke:'#E9A24F', 'stroke-width':1.5, opacity:.9 });
+    add('circle', { cx:x, cy:y, r:4.2, fill:'#0E151D', stroke:'#EEF3F7', 'stroke-width':2 });
+  }
+  // Detection box around the subject.
+  add('rect', { x:168, y:22, width:428, height:ground - 14, fill:'none', stroke:'#A3B3C2', 'stroke-width':1, 'stroke-dasharray':'2 7', opacity:.5 });
+  const label = add('text', { x:174, y:14, fill:'#A3B3C2', 'font-family':'IBM Plex Mono, monospace', 'font-size':11, 'letter-spacing':1.5 });
+  label.textContent = 'HORSE  0.97';
+</script>
 </body>
 </html>
