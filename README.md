@@ -52,10 +52,4 @@ If my open-source tools or graphics work help you, you can support them through 
 
 <br>
 
-<p align="center">
-  <img src="assets/soma-signature.png" width="100%" alt="SomaCoder wordmark artwork">
-</p>
-
-<p align="center"><sub>The SomaCoder handle and artwork are a nod to <i>SOMA</i> (Frictional Games), one of my favorite games.</sub></p>
-
 <p align="center"><sub>This is a personal profile. My university affiliation is listed for identification only. Projects, opinions, and support links are my own and do not imply endorsement by the University of Pennsylvania.</sub></p>

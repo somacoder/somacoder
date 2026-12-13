@@ -17,7 +17,6 @@ $pages = @(
     @{ Out = 'hero';            Src = 'hero.html';           Size = '1280,400' }
     @{ Out = 'btn-sponsor';     Src = 'button.html#sponsor'; Size = '300,56' }
     @{ Out = 'btn-kofi';        Src = 'button.html#kofi';    Size = '300,56' }
-    @{ Out = 'soma-signature';  Src = 'soma-signature.html'; Size = '1280,180' }
 )
 
 $userData = Join-Path $env:TEMP "somacoder-render-$PID"
