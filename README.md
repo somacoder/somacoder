@@ -44,8 +44,6 @@ In my own time, I work on GPU graphics. I'm currently adding NVIDIA DLSS neural 
 
 <a href="https://github.com/sponsors/SomaCoder"><img src="assets/btn-sponsor.png" height="44" alt="Sponsor on GitHub"></a>&nbsp;&nbsp;<a href="https://ko-fi.com/somacoder"><img src="assets/btn-kofi.png" height="44" alt="Support on Ko-fi"></a>
 
-If my open-source tools or graphics work help you, you can support them through [GitHub Sponsors](https://github.com/sponsors/SomaCoder) or [Ko-fi](https://ko-fi.com/somacoder). Support goes to my independent work. It does not fund Penn research and is not a gift to the University of Pennsylvania.
+If my open-source tools or graphics work help you, you can support them through [GitHub Sponsors](https://github.com/sponsors/SomaCoder) or [Ko-fi](https://ko-fi.com/somacoder). 
 
 <br>
-
-<p align="center"><sub>This is a personal profile. My university affiliation is listed for identification only. Projects, opinions, and support links are my own and do not imply endorsement by the University of Pennsylvania.</sub></p>
