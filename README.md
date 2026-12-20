@@ -1,11 +1,7 @@
-<!-- Banner, button, and signature sources: assets/src (render.ps1). -->
-<p align="center">
-  <img src="assets/hero.png" width="100%" alt="G. Keith Bartley, Jr., research software engineer. Computer vision, GPU computing, and lab hardware. The artwork shows a walking horse traced as a pose-estimation skeleton.">
-</p>
 
 # G. Keith Bartley, Jr.
 
-I'm a research software engineer at the University of Pennsylvania, where I work in an equine research lab. I write the lab's software, manage its GPU servers, and design the custom hardware its studies use.
+I'm a research software engineer and write lab software, manage GPU servers, and design the custom hardware for studies to use.
 
 Most of my work is in private repositories, so I describe it here by area rather than by project.
 
