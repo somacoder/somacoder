@@ -1,7 +1,7 @@
 
 # G. Keith Bartley, Jr.
 
-I'm a research software engineer and write lab software, manage GPU servers, and design custom hardware for research studies.
+I'm an engineer in research and write lab software, manage GPU servers, and design custom hardware for research studies.
 
 Most of my work is in private repositories, so I describe it here by area rather than by project.
 
