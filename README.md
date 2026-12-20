@@ -1,5 +1,5 @@
 
-# G. Keith Bartley, Jr.
+# G. Keith Bartley
 
 I'm an engineer in research and write lab software, manage GPU servers, and design custom hardware for research studies.
 
