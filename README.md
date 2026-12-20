@@ -15,12 +15,6 @@ Most of my work is in private repositories, so I describe it here by area rather
 | **Hardware and electronics** | Circuit boards, load-cell and pressure sensing, device control, and 3D-printed fixtures and enclosures. |
 | **Local AI tools** | Self-hosted language-model assistants with document search and voice interfaces. |
 
-Earlier projects include genomics pipelines, neuron identification and tracking in *C. elegans*, and 3D face reconstruction.
-
-## Outside the lab
-
-In my own time, I work on GPU graphics. I'm currently adding NVIDIA DLSS neural rendering to an open-source Xbox Series compatibility layer for Windows.
-
 ## Toolkit
 
 <p>
