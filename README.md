@@ -9,7 +9,7 @@ Most of my work is in private repositories, so I describe it here by area rather
 
 | Area | Examples |
 | :-- | :-- |
-| **Computer vision** | Multi-camera capture and calibration, markerless pose estimation for horses, gait and behavior analysis, and annotation tools. |
+| **Computer vision** | Multi-camera capture and calibration, markerless pose estimation for humans and quadruped animals, gait and behavior analysis, and annotation tools. |
 | **Imaging and 3D** | CT and MRI segmentation, histology quantification, 3D scanning and surface reconstruction, and interactive anatomy viewers. |
 | **Research computing** | Multi-GPU servers and virtual machines, job scheduling, system monitoring, and backups for research data. |
 | **Hardware and electronics** | Circuit boards, load-cell and pressure sensing, device control, and 3D-printed fixtures and enclosures. |
