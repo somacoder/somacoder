@@ -5,6 +5,8 @@ I'm an engineer in research and write lab software, manage GPU servers, and desi
 
 Most of my work is in private repositories, so I describe it here by area rather than by project.
 
+**Public graphics project:** [luminance-lab](https://github.com/somacoder/luminance-lab) is a C++ and Direct3D 12 rendering lab with HDR10 output, automated image tests on Microsoft's WARP software renderer, and frame-time benchmarks with statistical summaries.
+
 ## What I work on
 
 | Area | Examples |
