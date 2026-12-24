@@ -5,7 +5,7 @@ I'm an engineer in research and write lab software, manage GPU servers, and desi
 
 Most of my work is in private repositories, so I describe it here by area rather than by project.
 
-**Public graphics project:** [luminance-lab](https://github.com/somacoder/luminance-lab) is a C++ and Direct3D 12 rendering lab with HDR10 output, automated image tests on Microsoft's WARP software renderer, and frame-time benchmarks with statistical summaries.
+**Open-source graphics work:** I contribute to [wgpu](https://github.com/gfx-rs/wgpu), the Rust graphics library that implements WebGPU in Firefox and Deno. I work on its shader translator, naga, so that shaders give the same results on Direct3D 12, Vulkan, Metal and OpenGL. I find these differences by running the same shaders on every backend and comparing the output. See [my wgpu pull requests](https://github.com/gfx-rs/wgpu/pulls?q=is%3Apr+author%3Asomacoder).
 
 ## What I work on
 
